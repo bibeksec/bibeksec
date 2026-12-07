@@ -171,7 +171,8 @@ flowchart LR
 ###  Lab Progress
 
 <div align="center">
-    <img width="1243" height="935" alt="Screenshot from 2026-11-06 18-08-02" src="https://github.com/user-attachments/assets/ddc98fef-a33e-4632-b04a-77cc334bee75" />
+    <img width="1113" height="923" alt="Screenshot from 2026-12-07 10-30-35" src="https://github.com/user-attachments/assets/83f02431-2a27-42df-be4e-58b281ea4f58" />
+
 </div>
 
 <!-- FILL IN with REAL numbers, then delete this comment:
