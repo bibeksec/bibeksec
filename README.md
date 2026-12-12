@@ -14,7 +14,7 @@
 [![PortSwigger](https://img.shields.io/badge/PortSwigger-Academy-ff6633?style=for-the-badge&logo=portswigger&logoColor=white)](https://portswigger.net/web-security)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/NwLnFoZCvI/)
 
-![Profile views](https://komarev.com/ghpvc/?username=bibeksec&label=Profile%20Views&color=00ff9c&style=flat-square)
+![Profile views](https://bibeksec.bibek-security.workers.dev/)
 ![Location](https://img.shields.io/badge/Based%20in-Nepal%20🇳🇵-0a7d5a?style=flat-square)
 ![OS](https://img.shields.io/badge/Daily%20driver-Linux%20Mint-87cf3e?style=flat-square&logo=linuxmint&logoColor=white)
 
